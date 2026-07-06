@@ -1,0 +1,48 @@
+{
+  "name": "Shree Ram Go Seva - Milk Dairy Management",
+  "short_name": "Go Seva",
+  "description": "Offline milk dairy management app for customers, milk entries, payments and reports.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7FAF6",
+  "theme_color": "#1B5E20",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='28' fill='%231B5E20'/><circle cx='96' cy='106' r='54' fill='white'/><path d='M78 58 Q96 20 114 58' stroke='%23D4AF37' stroke-width='10' fill='none' stroke-linecap='round'/><circle cx='96' cy='106' r='20' fill='%232E7D32'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='74' fill='%231B5E20'/><circle cx='256' cy='282' r='144' fill='white'/><path d='M208 154 Q256 54 304 154' stroke='%23D4AF37' stroke-width='26' fill='none' stroke-linecap='round'/><circle cx='256' cy='282' r='54' fill='%232E7D32'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='%231B5E20'/><circle cx='96' cy='106' r='48' fill='white'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Milk Entry",
+      "short_name": "Milk Entry",
+      "url": "./milk.html",
+      "description": "Quickly add a morning or evening milk entry"
+    },
+    {
+      "name": "Add Payment",
+      "short_name": "Payment",
+      "url": "./payments.html",
+      "description": "Record a customer payment"
+    }
+  ]
+}
